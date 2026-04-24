@@ -1,0 +1,672 @@
+# Translation of Plugins - Modern Cart – WooCommerce Side Cart &amp; Popup Cart - Stable (latest release) in Russian
+# This file is distributed under the same license as the Plugins - Modern Cart – WooCommerce Side Cart &amp; Popup Cart - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2025-09-27 12:23:49+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n % 10 == 1 && n % 100 != 11) ? 0 : ((n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14)) ? 1 : 2);\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: ru\n"
+"Project-Id-Version: Plugins - Modern Cart – WooCommerce Side Cart &amp; Popup Cart - Stable (latest release)\n"
+
+#. translators: 1: sale text (e.g., "Save"), 2: percentage value (e.g., "20")
+#: inc/functions.php:166
+msgid "%1$s %2$s"
+msgstr "%1$s %2$s"
+
+#. translators: %1$s: field label , %2$s: field value
+#: inc/cart.php:411
+msgid "%1$s: %2$s"
+msgstr "%1$s: %2$s"
+
+#: templates/cart/powered-by.php:21
+msgid "(opens in a new tab)"
+msgstr "(откроется в новой вкладке)"
+
+#: templates/cart/recommendation-empty.php:146
+#: templates/cart/recommendations.php:136
+msgid "Sign Up Now"
+msgstr "Зарегистрироваться сейчас"
+
+#: admin-core/inc/settings-fields.php:357
+msgid "Small"
+msgstr "Небольшой"
+
+#: inc/slide-out.php:132
+msgid "Add"
+msgstr "Добавить"
+
+#: templates/cart/recommendation-empty.php:155
+#: templates/cart/recommendations.php:145
+msgid "Add to Cart"
+msgstr "Добавить в корзину"
+
+#: admin-core/inc/settings-fields.php:130 admin-core/assets/build/settings.js:1
+msgid "Style 1"
+msgstr "Стиль 1"
+
+#: admin-core/inc/settings-fields.php:390
+msgid "Animation Speed"
+msgstr "Скорость анимации"
+
+#: admin-core/inc/settings-fields.php:134
+#: inc/abilities/settings/get-available-options.php:173
+#: admin-core/assets/build/settings.js:1
+msgid "Style 2"
+msgstr "Стиль 2"
+
+#: admin-core/inc/settings-fields.php:82 admin-core/inc/settings-fields.php:83
+msgid "Styling"
+msgstr "Стилизация"
+
+#: inc/slide-out.php:370 admin-core/assets/build/settings.js:7
+msgid "Apply"
+msgstr "Применить"
+
+#: inc/cart.php:229 templates/cart/cart-totals-simple.php:28
+#: templates/cart/cart-totals-style2.php:24
+#: admin-core/assets/build/settings.js:7
+msgid "Subtotal"
+msgstr "Промежуточный итог"
+
+#: inc/slide-out.php:663
+msgid "Available on backorder"
+msgstr "Доступно по предзаказу"
+
+#: inc/cart.php:396
+msgid "Tax Amount"
+msgstr "Сумма налога"
+
+#: admin-core/inc/settings-fields.php:301
+msgid "Body Color"
+msgstr "Цвет основной части"
+
+#: inc/cart.php:291 admin-core/assets/build/settings.js:7
+msgid "Total"
+msgstr "Итого"
+
+#: admin-core/inc/settings-fields.php:258
+#: inc/abilities/settings/get-available-options.php:243
+msgid "Bottom Left"
+msgstr "Внизу слева"
+
+#: inc/slide-out-ajax.php:441
+msgid "Undo?"
+msgstr "Отменить?"
+
+#: admin-core/inc/settings-fields.php:262
+msgid "Bottom Right"
+msgstr "Справа внизу"
+
+#. Author of the plugin
+#: modern-cart.php templates/cart/powered-by.php:20
+msgid "CartFlows"
+msgstr "CartFlows"
+
+#: inc/slide-out.php:655
+msgid "View details"
+msgstr "Посмотреть деталей"
+
+#: admin-core/inc/settings-fields.php:218
+msgid "Checkout Button Text"
+msgstr "Текст кнопки оформления заказа"
+
+#. translators: %s: product name
+#: inc/slide-out-ajax.php:98
+msgid "You cannot add another \"%s\" to your cart."
+msgstr "Вы не можете добавить «%s» в корзину ещё раз."
+
+#: admin-core/inc/settings-fields.php:280
+msgid "Colors"
+msgstr "Цвета"
+
+#: admin-core/admin-menu.php:204 admin-core/admin-menu.php:350
+#: admin-core/admin-menu.php:383
+msgid "You do not have sufficient permissions to access this page."
+msgstr "У вас недостаточно прав для доступа к этой странице."
+
+#: templates/cart/coupon-form.php:40
+msgid "Coupon code"
+msgstr "Код купона"
+
+#: admin-core/inc/settings-fields.php:109
+#: admin-core/inc/settings-fields.php:147 admin-core/assets/build/settings.js:1
+msgid "Disable"
+msgstr "Отключить"
+
+#: inc/cart.php:257 templates/cart/cart-totals-style2.php:28
+#: admin-core/assets/build/settings.js:7
+msgid "Discount"
+msgstr "Скидка"
+
+#: templates/cart/coupon-form.php:38
+msgid "Enter coupon code"
+msgstr "Введите код купона"
+
+#: admin-core/inc/settings-fields.php:117
+#: inc/abilities/settings/get-available-options.php:77
+#: admin-core/assets/build/settings.js:1
+msgid "Entire Website"
+msgstr "Весь сайт"
+
+#: admin-core/inc/settings-fields.php:155
+msgid "Expand"
+msgstr "Развернуть"
+
+#: admin-core/admin-menu.php:246
+msgid "Failed to save settings."
+msgstr "Не удалось сохранить настройки."
+
+#: admin-core/inc/settings-fields.php:64 admin-core/inc/settings-fields.php:65
+msgid "General"
+msgstr "Общие"
+
+#: admin-core/inc/settings-fields.php:293
+msgid "Heading Color"
+msgstr "Цвет заголовка"
+
+#. Author URI of the plugin
+#: modern-cart.php
+msgid "https://cartflows.com/"
+msgstr "https://cartflows.com/"
+
+#. Translators: %s Product title.
+#: inc/slide-out-ajax.php:436
+msgid "Item"
+msgstr "Позиция"
+
+#: admin-core/inc/settings-fields.php:365
+#: inc/abilities/settings/get-available-options.php:195
+msgid "Large"
+msgstr "Большой"
+
+#: admin-core/inc/settings-fields.php:195
+msgid "Main Heading"
+msgstr "Основной заголовок"
+
+#: admin-core/inc/settings-fields.php:361
+msgid "Medium"
+msgstr "Средний"
+
+#: admin-core/inc/settings-fields.php:346
+msgid "Miscellaneous"
+msgstr "Смешанный"
+
+#. Plugin Name of the plugin
+#: modern-cart.php
+msgid "Modern Cart Starter for WooCommerce"
+msgstr "Modern Cart Starter for WooCommerce"
+
+#: inc/slide-out.php:73
+msgid "OR"
+msgstr "ИЛИ"
+
+#: templates/cart/cart-totals-style2.php:36
+#: admin-core/assets/build/settings.js:7
+msgid "Order Summary"
+msgstr "Сводка заказа"
+
+#: templates/cart/powered-by.php:19
+msgid "Powered by"
+msgstr "На платформе"
+
+#: templates/cart/price.php:16
+msgid "Price:"
+msgstr "Цена:"
+
+#. translators: %s: product price
+#: inc/functions.php:155
+msgid "Price: %s"
+msgstr "Цена: %s"
+
+#: admin-core/inc/settings-fields.php:285
+msgid "Primary Color"
+msgstr "Основной цвет"
+
+#: inc/helper.php:107 admin-core/assets/build/settings.js:7
+msgid "Proceed to Checkout"
+msgstr "Перейти к оформлению заказа"
+
+#: templates/cart/price.php:14
+msgid "Product Price"
+msgstr "Цена товара"
+
+#: templates/cart/quantity-selector.php:29
+msgid "Quantity"
+msgstr "Кол-во"
+
+#: templates/cart/cart-item-style1.php:154
+#: admin-core/assets/build/settings.js:7
+msgid "Remove"
+msgstr "Удалить"
+
+#: templates/cart/recommendation-empty.php:118
+#: templates/cart/recommendations.php:108
+msgid "Select Options"
+msgstr "Выбрать параметры"
+
+#: plugin-loader.php:211 admin-core/assets/build/settings.js:1
+msgid "Settings"
+msgstr "Настройки"
+
+#: admin-core/admin-menu.php:243
+msgid "Settings saved successfully."
+msgstr "Настройки успешно сохранены."
+
+#: inc/cart.php:143 admin-core/assets/build/settings.js:7
+msgid "Shipping"
+msgstr "Доставка"
+
+#: inc/cart.php:395
+msgid "Shipping Cost"
+msgstr "Стоимость доставки"
+
+#: inc/scripts.php:170
+msgid "Edit Cart"
+msgstr "Изменить корзину"
+
+#. translators: %s: product name
+#: inc/slide-out-ajax.php:316
+msgid "\"%s\" has been updated."
+msgstr "%s обновлен."
+
+#. translators: %s: product name
+#: inc/slide-out-ajax.php:333
+msgid "\"%s\" was removed from your cart"
+msgstr "Товар %s был удалён из корзины"
+
+#. Translators: %s Product title.
+#: inc/slide-out-ajax.php:440 inc/slide-out-ajax.php:444
+msgid "%s removed."
+msgstr "%s удалён."
+
+#. Translators: %s Product title.
+#: inc/slide-out-ajax.php:436
+msgctxt "Item name in quotes"
+msgid "&ldquo;%s&rdquo;"
+msgstr "&ldquo;%s&rdquo;"
+
+#. translators: %s: tax amount and estimated text.
+#: inc/cart.php:350
+msgid "(includes %s)"
+msgstr "(включая %s)"
+
+#: admin-core/inc/settings-fields.php:124
+#: inc/abilities/settings/get-available-options.php:149
+msgid "Cart Style"
+msgstr "Стиль корзины"
+
+#: inc/cart.php:394
+msgid "Cart Subtotal"
+msgstr "Подытог корзины"
+
+#: inc/cart.php:398
+msgid "Cart Total"
+msgstr "Сумма корзины"
+
+#: inc/slide-out.php:400
+msgid "Checkout now"
+msgstr "Оплатить"
+
+#: templates/cart/header-style1.php:17 templates/cart/header-style1.php:61
+#: templates/cart/header-style2.php:20 templates/cart/header-style2.php:24
+msgid "Close cart"
+msgstr "Закрыть корзину"
+
+#. translators: %1$s is replaced with the coupon name and %2$s with the coupon
+#. amount
+#: inc/slide-out.php:315
+msgid "Coupon \"%1$s\" (%2$s)"
+msgstr "Промокод \"%1$s\" (%2$s)"
+
+#: inc/slide-out-ajax.php:240
+msgid "Coupon has been removed."
+msgstr "Купон удалён."
+
+#: templates/cart/quantity-selector.php:21
+msgid "Decrease quantity"
+msgstr "Уменьшить кол-во"
+
+#: inc/slide-out-ajax.php:81 inc/slide-out-ajax.php:288
+msgid "Did not pass security check"
+msgstr "Не прошел проверку безопасности"
+
+#: inc/cart.php:397
+msgid "Discount Amount"
+msgstr "Размер скидки"
+
+#: admin-core/inc/settings-fields.php:242
+msgid "Discount Label"
+msgstr "Ярлык скидки"
+
+#: inc/slide-out-ajax.php:193
+msgid "Enter a coupon code!"
+msgstr "Введите код купона!"
+
+#: inc/helper.php:103 inc/slide-out.php:369 inc/slide-out.php:422
+#: admin-core/assets/build/settings.js:7
+msgid "Enter discount code"
+msgstr "Введите код скидки"
+
+#. translators: %s: country name for tax estimation.
+#: inc/cart.php:339
+msgid "estimated for %s"
+msgstr "оценивается для %s"
+
+#: templates/cart/quantity-selector.php:52
+msgid "Increase quantity"
+msgstr "Увеличить кол-во"
+
+#: admin-core/inc/settings-fields.php:151
+msgid "Minimize"
+msgstr "Минимизировать"
+
+#: admin-core/admin-menu.php:346 admin-core/admin-menu.php:379
+#: inc/floating-ajax.php:41
+msgid "Nonce verification failed."
+msgstr "Не удалось выполнить проверку одноразового номера."
+
+#: inc/slide-out.php:657
+msgid "Product details"
+msgstr "Сведения о товаре"
+
+#: admin-core/inc/settings-fields.php:351
+#: inc/abilities/settings/get-available-options.php:182
+msgid "Product Image Size"
+msgstr "Размер изображения товара"
+
+#: inc/slide-out-ajax.php:88
+msgid "Product not found"
+msgstr "Товар не найден"
+
+#: inc/slide-out.php:324
+msgid "Remove coupon"
+msgstr "Удалить купон"
+
+#: inc/slide-out-ajax.php:235
+msgid "Sorry there was a problem removing this coupon."
+msgstr "Произошла ошибка при удалении этого купона."
+
+#. translators: %s: product name
+#: inc/slide-out-ajax.php:309
+msgid "Sorry, \"%s\" is not in stock. Please edit your cart and try again. We apologize for any inconvenience caused."
+msgstr "К сожалению, «%s» отсутствует на складе. Пожалуйста, измените свой заказ. Приносим вам извинения за доставленные неудобства."
+
+#: inc/slide-out-ajax.php:189
+msgid "Sorry, this coupon code is already applied!"
+msgstr "Извините, этот промокод уже применен!"
+
+#: inc/slide-out-ajax.php:184
+msgid "Sorry, this coupon code is not valid!"
+msgstr "Извините, этот промокод недействителен!"
+
+#. translators: 1: product name 2: quantity in stock
+#: inc/slide-out-ajax.php:326
+msgid "Sorry, we do not have enough \"%1$s\" in stock to fulfill your order (%2$s available). We apologize for any inconvenience caused."
+msgstr "К сожалению, у нас недостаточно позиций \"%1$s\" на складе, чтобы выполнить ваш заказ (доступно %2$s). Просим прощения за доставленные неудобства."
+
+#: admin-core/inc/settings-fields.php:113 admin-core/assets/build/settings.js:1
+msgid "WooCommerce Pages"
+msgstr "Страницы WooCommerce"
+
+#: inc/slide-out.php:403
+msgid "Your cart is empty. Shop now"
+msgstr "Ваша корзина пуста. За покупками"
+
+#: inc/slide-out-ajax.php:166
+msgid "Your coupon code was applied successfully."
+msgstr "Купон успешно применен."
+
+#. translators: %s: product name
+#: inc/slide-out-ajax.php:113
+msgid "\"%s\" has been added to the cart."
+msgstr "\"%s\" добавлен в вашу корзину."
+
+#: admin-core/inc/settings-fields.php:142
+msgid "Allow customers to enter a coupon code in the cart to apply discounts."
+msgstr "Позвольте покупателям вводить код купона в корзине, чтобы применить скидки."
+
+#: inc/slide-out.php:291
+msgid "Applied Coupons"
+msgstr "Применённые купоны"
+
+#: templates/cart/coupon-form.php:48
+msgid "Apply coupon code"
+msgstr "Применить код купона"
+
+#. translators: %d: number of items in cart
+#: templates/shop/floating-inner.php:23
+msgid "Cart Button with %d items"
+msgstr "Кнопка корзины с %d товарами"
+
+#: admin-core/inc/settings-fields.php:372
+msgid "Cart Item Padding"
+msgstr "Внутренний отступ для элементов корзины"
+
+#: inc/slide-out-ajax.php:390
+msgid "Cart updated successfully!"
+msgstr "Корзина успешно обновлена!"
+
+#: inc/slide-out.php:533 admin-core/assets/build/settings.js:7
+msgid "Check out our shop to see what's available"
+msgstr "Загляните в наш магазин, чтобы посмотреть, что есть в наличии"
+
+#: admin-core/inc/settings-fields.php:294
+msgid "Choose a color for the headings in the cart."
+msgstr "Выбрать цвет для заголовков в корзине."
+
+#: admin-core/inc/settings-fields.php:302
+msgid "Choose a color for the text in your cart."
+msgstr "Выбрать цвет для текста в корзине."
+
+#: admin-core/inc/settings-fields.php:391
+msgid "Choose how fast or slow the animation plays."
+msgstr "Выбрать, насколько быстро или медленно будет воспроизводиться анимация."
+
+#: admin-core/inc/settings-fields.php:352
+msgid "Choose the size of product images displayed in the cart."
+msgstr "Выбрать размер изображений товаров, отображаемых в корзине."
+
+#: admin-core/inc/settings-fields.php:104
+msgid "Choose where you want to enable the cart on your website."
+msgstr "Выбрать, где Вы хотите включить корзину на Вашем сайте."
+
+#: admin-core/inc/settings-fields.php:210
+msgid "Coupon Field Placeholder"
+msgstr "Заполнитель поля купона"
+
+#: admin-core/inc/settings-fields.php:202
+msgid "Coupon Field Title"
+msgstr "Название поля купона"
+
+#: admin-core/inc/settings-fields.php:219
+msgid "Customize the text on your checkout button to match your store's style and guide customers clearly."
+msgstr "Настройте текст на кнопке оформления заказа, чтобы он соответствовал стилю Вашего магазина и четко ориентировал клиентов."
+
+#: admin-core/inc/settings-fields.php:375
+msgid "Default padding: 20px"
+msgstr "Внутренний отступ по умолчанию: 20px"
+
+#: admin-core/inc/settings-fields.php:394
+msgid "Default speed: 300"
+msgstr "Скорость по умолчанию: 300"
+
+#: admin-core/inc/settings-fields.php:221
+msgid "Default value: Checkout now"
+msgstr "Значение по умолчанию: Оформить заказ сейчас"
+
+#: admin-core/inc/settings-fields.php:213
+msgid "Default value: Enter discount code"
+msgstr "Значение по умолчанию: Введите код скидки"
+
+#: admin-core/inc/settings-fields.php:205
+msgid "Default value: Got a Discount Code?"
+msgstr "Значение по умолчанию: Есть код скидки?"
+
+#: admin-core/inc/settings-fields.php:229
+msgid "Default value: You're {amount} away from free shipping!"
+msgstr "Значение по умолчанию: Вы находитесь на расстоянии {суммы} от бесплатной доставки!"
+
+#: admin-core/inc/settings-fields.php:141
+msgid "Display Coupon Field"
+msgstr "Поле для отображения купона"
+
+#: admin-core/inc/settings-fields.php:169 admin-core/assets/build/settings.js:1
+#: admin-core/assets/build/settings.js:7
+msgid "Enable Free Shipping Bar"
+msgstr "Включить панель бесплатной доставки"
+
+#: admin-core/inc/settings-fields.php:103
+#: inc/abilities/settings/get-available-options.php:71
+msgid "Enable Modern Cart"
+msgstr "Включить современную корзину"
+
+#: admin-core/inc/settings-fields.php:211
+msgid "Enter a placeholder text for the coupon field (e.g., \"Enter your coupon code\")."
+msgstr "Введите текст-заполнитель для поля купона (напр.: \"Введите код купона\")."
+
+#: admin-core/inc/settings-fields.php:203
+msgid "Enter a title for the coupon field to let users know what it's for."
+msgstr "Введите название поля для купона, чтобы пользователи знали, для чего оно предназначено."
+
+#: inc/helper.php:91
+msgid "Even better with these!"
+msgstr "Еще лучше с этими!"
+
+#: admin-core/inc/settings-fields.php:252
+msgid "Floating Cart Button Position"
+msgstr "Позиция кнопки плавающей корзины"
+
+#: admin-core/inc/settings-fields.php:76 admin-core/inc/settings-fields.php:77
+msgid "Floating Cart Icon"
+msgstr "Плавающий значок корзины"
+
+#: admin-core/inc/settings-fields.php:226
+msgid "Free Shipping Bar Text"
+msgstr "Текст панели бесплатной доставки"
+
+#: inc/helper.php:99 inc/slide-out.php:368 inc/slide-out.php:421
+#: admin-core/assets/build/settings.js:7
+msgid "Got a Discount Code?"
+msgstr "У Вас есть код на скидку?"
+
+#: inc/helper.php:95
+msgid "Let's find you something perfect"
+msgstr "Давайте найдем для Вас что-нибудь идеальное"
+
+#: admin-core/admin-menu.php:64 inc/abilities/register-abilities.php:47
+msgid "Modern Cart"
+msgstr "Современная корзина"
+
+#: modern-cart.php:70
+msgid "Modern Cart for WooCommerce: Update Required"
+msgstr "Современная корзина для WooCommerce: Требуется обновление"
+
+#: admin-core/admin-menu.php:226
+msgid "No valid setting keys found."
+msgstr "Не найдено ни одного подходящего ключа настройки."
+
+#: admin-core/inc/settings-fields.php:125
+msgid "Pick a cart design that best suits your store's look and feel."
+msgstr "Выбрать дизайн корзины, который наилучшим образом соответствует внешнему виду и атмосфере Вашего магазина."
+
+#: inc/slide-out-ajax.php:58
+msgid "Product Data missing"
+msgstr "Данные о товаре отсутствуют"
+
+#: inc/slide-out-ajax.php:116
+msgid "Product not added on cart. Try again."
+msgstr "Товар не добавлен в корзину. Попробуйте еще раз."
+
+#: templates/cart/quantity-selector.php:16
+msgid "Quantity controls"
+msgstr "Контроль количества"
+
+#. translators: %1$s is replaced with the coupon name and %2$s with the coupon
+#. amount
+#: inc/slide-out.php:323
+msgid "Remove coupon %1$s (%2$s)"
+msgstr "Удалить купон %1$s (%2$s)"
+
+#: templates/cart/cart-item-style1.php:151
+#: templates/cart/cart-item-style2.php:153
+msgid "Remove Item From Cart"
+msgstr "Удалить товар из корзины"
+
+#: inc/helper.php:87 inc/slide-out.php:441
+#: admin-core/assets/build/settings.js:7
+msgid "Review Your Cart"
+msgstr "Отзыв о Вашей корзине"
+
+#: admin-core/inc/settings-fields.php:286
+msgid "Select the main color for your design."
+msgstr "Выбрать основной цвет для Вашего дизайна."
+
+#: admin-core/inc/settings-fields.php:253 admin-core/assets/build/settings.js:7
+msgid "Select where you want to position floating cart button on your website."
+msgstr "Выбрать место, где Вы хотите разместить на своем сайте позицию с плавающей корзиной."
+
+#: admin-core/inc/settings-fields.php:196
+msgid "Set the main heading for your cart. This is the most important title and helps customers understand what this section is about."
+msgstr "Установить основной заголовок для Вашей корзины. Это самое важное название, которое помогает клиентам понять, о чем этот раздел."
+
+#: admin-core/inc/settings-fields.php:373
+msgid "Set the padding around each item in the cart (in pixels)."
+msgstr "Установить внутренний отступ вокруг каждого товара в корзине (в пикселях)."
+
+#: admin-core/admin-menu.php:63
+msgid "Settings - Modern Cart Woo"
+msgstr "Настройки - Современная корзина Woo"
+
+#: templates/cart/cart-totals-simple.php:18
+#: templates/cart/cart-totals-style2.php:16
+msgid "Shipping Fee"
+msgstr "Комиссия за доставку"
+
+#. translators: %1$s: link html start, %2$s: link html end.
+#: admin-core/inc/settings-fields.php:172
+msgid "Shows a progress bar that lets customers see how much more they need to spend to get free shipping. To enable this, turn on Free Shipping in your WooCommerce shipping settings. Need help? Check out %1$s this guide%2$s."
+msgstr "Показывает индикатор выполнения, позволяющий клиентам увидеть, насколько больше им нужно потратить, чтобы получить бесплатную доставку. Чтобы включить эту функцию, включите Free Shipping в настройках доставки WooCommerce. Нужна помощь? Посмотрите %1$s это руководство%2$s."
+
+#: inc/scripts.php:169
+msgid "Somethings wrong! try again later"
+msgstr "Что-то не так! Попробуйте позже"
+
+#: admin-core/inc/settings-fields.php:70 admin-core/inc/settings-fields.php:71
+msgid "Text Label"
+msgstr "Текстовая этикетка"
+
+#. Description of the plugin
+#: modern-cart.php
+msgid "The Modern Cart Starter enhances your WooCommerce cart with more features and customization options."
+msgstr "Modern Cart Starter расширяет возможности Вашей корзины WooCommerce за счет дополнительных функций и параметров настройки."
+
+#: admin-core/inc/settings-fields.php:227
+msgid "Use {amount} to show the remaining amount to spend."
+msgstr "Используйте {amount}, чтобы показать оставшуюся сумму, которую нужно потратить."
+
+#. translators: %s: product name
+#: templates/cart/cart-item-style1.php:124
+#: templates/cart/cart-item-style2.php:123
+msgid "View %s product page"
+msgstr "Посмотреть страницу товара %s"
+
+#. translators: %1$s and %2$s are opening and closing <strong> tags for
+#. emphasis.
+#: modern-cart.php:75
+msgid "You're using an older version of %1$sModern Cart for WooCommerce%2$s. Please update to version %1$s1.2.0 or higher%2$s so it works smoothly with %1$sModern Cart Starter%2$s."
+msgstr "Вы используете старую версию %1$sModern Cart for WooCommerce%2$s. Обновите ее до версии %1$s1.2.0 или выше%2$s, чтобы она работала без сбоев с %1$sModern Cart Starter%2$s."
+
+#: inc/cart.php:542 inc/helper.php:111 admin-core/assets/build/settings.js:7
+msgid "You're {amount} away from free shipping!"
+msgstr "Вы находитесь на расстоянии {суммы} от бесплатной доставки!"
+
+#: inc/slide-out.php:446
+msgid "Your Cart Is Empty"
+msgstr "Ваша корзина пуста"
+
+#: inc/slide-out.php:130
+msgid "Your Cart Is Empty, Let's Fix That!"
+msgstr "Ваша корзина пуста, давайте исправим это!"
